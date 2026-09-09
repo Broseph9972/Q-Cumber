@@ -5,4 +5,5 @@
 ---
 9/9 26
 
-Started work
+Worked on koeg's guide, got a finished schematic, hopefully i can add something extra on top for some extra stuff on top.
+i want to make it low profile if possible and maybe use silent switches.
